@@ -1,5 +1,4 @@
 # Evidencia Final - Computación Avanzada en Java
- Eberg Jesús Esquivel Garza 2819876
 
  ## Acerca de
  El proyecto esta diseñado para que el usuario pueda aplicar los 4 recursos REST desde el spring framework de la aplicación. 
@@ -30,3 +29,9 @@
 * Se va a seleccionar exportar como proyecto de Maven
 * Actualizar las dependencias
 * Correr en el servidor
+
+## Creditos
+ Eberg Jesús Esquivel Garza 2819876
+
+## Licencias
+ Todos pueden utilizar el programa mientras lo tengan descargado y cuenten con el usuario y contraseña.
