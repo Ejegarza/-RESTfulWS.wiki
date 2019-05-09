@@ -1,4 +1,4 @@
-**#  Evidencia Final - Computación Avanzada en Java**
+#  Evidencia Final - Computación Avanzada en Java
  Eberg Jesús Esquivel Garza
 
  **## Acerca de** 
